@@ -107,17 +107,37 @@
         Purchases are processed and verified through Apple; we do not receive payment card details.
       </p>
 
-      <h2 id="smart-tv-remote">Smart TV Remote: local control and purchase analytics</h2>
+      <h2 id="smart-tv-remote">Smart TV Remote (Remote Control for TV App)</h2>
+      <h3>Finding and controlling your TV</h3>
       <p>
-        Smart TV Remote discovers compatible televisions and sends commands over your local network.
-        Saved television connection information is used to provide remote-control features. Our custom
-        Firebase usage events use limited categories such as television brand, connection outcome,
-        onboarding and experiment group; they do not include TV names, local addresses, pairing
-        codes or text you type on the remote. Usage analytics can be disabled in the app's Settings.
-        Google Analytics for Firebase may process app-instance identifiers, device and app information,
-        interaction and purchase events, and approximate location derived from network information.
-        See <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.
+        The app uses Local Network access to find and connect to compatible TVs. It sends commands and
+        text entered with the remote keyboard to the selected device over your local network.
+        Only pair with devices you trust. You can turn off Local Network access in iOS or iPadOS
+        Settings. This can prevent discovery and remote control.
       </p>
+      <p>
+        Recent device names, network addresses, preferences and usage counters are stored locally.
+        Pairing credentials are stored in Apple Keychain and may remain after the app is removed.
+        To revoke a pairing, remove the remote from the TV’s trusted devices where supported.
+        If you choose Share Diagnostics, review the report before sending it to the recipient you select.
+      </p>
+      <h3>Usage analytics</h3>
+      <p>
+        In the release app, usage analytics is on by default when Firebase is configured, unless you
+        previously disabled it. To change this preference, open Settings in the app, select Privacy
+        and switch off Usage analytics. This stops further collection through Firebase Analytics
+        and resets its local analytics data.
+      </p>
+      <p>
+        We use Google Analytics for Firebase to understand setup, connection failures, feature use
+        and subscription offers. Events may be linked to an app installation. Google may process
+        app-instance identifiers, device and app information, diagnostic and interaction events,
+        purchase events and approximate location derived from network information. Our custom events
+        include categories such as TV brand, pairing outcome and offer group. We exclude TV names,
+        local addresses, pairing codes and text typed on the remote from these custom events.
+        See <a href="https://firebase.google.com/support/privacy">Firebase’s privacy information</a>.
+      </p>
+      <h3>Subscriptions and optional purchase analytics</h3>
       <p>
         Apple processes subscriptions and may send our subscription management service, RefundGuard,
         signed transaction and subscription lifecycle information, including purchase identifiers,
@@ -136,7 +156,7 @@
         data. It is not used for advertising tracking or to decide whether you receive Premium access.
       </p>
       <p>
-        Participation is optional and is off by default. You can turn it off in Settings or disable
+        Link purchase analytics is a separate option that is off by default. You can turn it off under Settings → Privacy or disable
         usage analytics to stop subsequent attribution uploads. An in-flight request may complete.
         Disabling collection does not erase historical records or stop Apple subscription notifications.
         Purchase and experiment records are retained as reasonably necessary for subscription
